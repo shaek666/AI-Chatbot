@@ -29,7 +29,7 @@ A backend-only AI chatbot service implementing Retrieval-Augmented Generation (R
 - `POST /api/auth/register/` - User registration
 - `POST /api/auth/login/` - User login with JWT tokens
 - `POST /api/token/refresh/` - Refresh JWT token
-- `GET /api/auth/profile/` - Get user profile
+- `GET  /api/auth/profile/` - Get user profile
 - `POST /api/auth/verify-email/` - Verify user email
 - `POST /api/auth/verify-email/<str:token>/` - Verify user email with token
 - `POST /api/auth/reset-password/request/` - Request a password reset email
