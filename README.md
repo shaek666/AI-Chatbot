@@ -36,13 +36,13 @@ A backend-only AI chatbot service implementing Retrieval-Augmented Generation (R
 - `POST /api/auth/reset-password/confirm/<str:token>/` - Confirm password reset with token and set new password
 
 ### Chat Operations
-- `GET, POST /api/chat/sessions/` - List and create chat sessions
-- `GET, PUT, PATCH, DELETE /api/chat/sessions/<int:pk>/` - Retrieve, update, and delete a chat session
-- `GET, POST /api/chat/sessions/<int:session_id>/messages/` - List and send messages in a session
+- `GET POST /api/chat/sessions/` - List and create chat sessions
+- `GET PUT, PATCH, DELETE /api/chat/sessions/<int:pk>/` - Retrieve, update, and delete a chat session
+- `GET POST /api/chat/sessions/<int:session_id>/messages/` - List and send messages in a session
 - `GET /api/chat/history/` - Retrieve user's chat history
 
 ### Document Management
-- `GET, POST /api/chat/documents/` - List and create documents
+- `GET POST /api/chat/documents/` - List and create documents
 - `POST /api/rag/index-documents/` - Index new documents
 - `POST /api/rag/chat/` - Chat with RAG pipeline
 
